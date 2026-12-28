@@ -1,19 +1,19 @@
 {
-  "fetchedAt": "2026-12-28T05:19:19.928204",
+  "fetchedAt": "2026-12-28T12:38:47.952410",
   "data": {
     "2330.TW": {
       "symbol": "2330.TW",
       "name": "台積電",
       "currency": "TWD",
-      "price": 2135.0,
-      "change": 15.0,
-      "changePct": 0.71,
+      "price": 2120.0,
+      "change": 0.0,
+      "changePct": 0.0,
       "prevClose": 2120.0,
-      "weekChange": 0.47,
-      "monthChange": -4.16,
+      "weekChange": -0.24,
+      "monthChange": -4.83,
       "week52High": 2387.09,
       "week52Low": 1960.0,
-      "volume": 14530926,
+      "volume": 18421774,
       "history": [
         {
           "date": "2026-11-09",
@@ -153,24 +153,24 @@
         },
         {
           "date": "2026-12-28",
-          "close": 2135.0
+          "close": 2120.0
         }
       ],
-      "updatedAt": "2026-12-28T05:19:20.244083"
+      "updatedAt": "2026-12-28T12:38:48.303843"
     },
     "2317.TW": {
       "symbol": "2317.TW",
       "name": "鴻海",
       "currency": "TWD",
-      "price": 223.5,
-      "change": -1.5,
-      "changePct": -0.67,
+      "price": 223.0,
+      "change": -2.0,
+      "changePct": -0.89,
       "prevClose": 225.0,
-      "weekChange": 0.45,
-      "monthChange": -6.49,
+      "weekChange": 0.22,
+      "monthChange": -6.69,
       "week52High": 247.5,
       "week52Low": 201.0,
-      "volume": 9769011,
+      "volume": 12588271,
       "history": [
         {
           "date": "2026-11-09",
@@ -310,24 +310,24 @@
         },
         {
           "date": "2026-12-28",
-          "close": 223.5
+          "close": 223.0
         }
       ],
-      "updatedAt": "2026-12-28T05:19:20.404419"
+      "updatedAt": "2026-12-28T12:38:48.466138"
     },
     "2886.TW": {
       "symbol": "2886.TW",
       "name": "兆豐金",
       "currency": "TWD",
-      "price": 42.0,
-      "change": -0.7,
-      "changePct": -1.64,
+      "price": 42.3,
+      "change": -0.4,
+      "changePct": -0.94,
       "prevClose": 42.7,
-      "weekChange": -6.15,
-      "monthChange": -20.45,
+      "weekChange": -5.47,
+      "monthChange": -19.89,
       "week52High": 56.5,
       "week52Low": 41.3,
-      "volume": 33355523,
+      "volume": 44239595,
       "history": [
         {
           "date": "2026-11-09",
@@ -467,24 +467,24 @@
         },
         {
           "date": "2026-12-28",
-          "close": 42.0
+          "close": 42.3
         }
       ],
-      "updatedAt": "2026-12-28T05:19:20.549954"
+      "updatedAt": "2026-12-28T12:38:48.646647"
     },
     "0050.TW": {
       "symbol": "0050.TW",
       "name": "元大台灣50",
       "currency": "TWD",
-      "price": 89.2,
-      "change": -0.05,
-      "changePct": -0.06,
+      "price": 88.85,
+      "change": -0.4,
+      "changePct": -0.45,
       "prevClose": 89.25,
-      "weekChange": -0.83,
-      "monthChange": -8.47,
+      "weekChange": -1.22,
+      "monthChange": -8.83,
       "week52High": 104.4,
       "week52Low": 82.05,
-      "volume": 80508843,
+      "volume": 89368960,
       "history": [
         {
           "date": "2026-11-09",
@@ -620,10 +620,10 @@
         },
         {
           "date": "2026-12-28",
-          "close": 89.2
+          "close": 88.85
         }
       ],
-      "updatedAt": "2026-12-28T05:19:20.697907"
+      "updatedAt": "2026-12-28T12:38:48.809197"
     },
     "0056.TW": {
       "symbol": "0056.TW",
@@ -637,7 +637,7 @@
       "monthChange": -13.7,
       "week52High": 53.95,
       "week52Low": 41.44,
-      "volume": 27288580,
+      "volume": 30693147,
       "history": [
         {
           "date": "2026-11-09",
@@ -776,7 +776,7 @@
           "close": 44.66
         }
       ],
-      "updatedAt": "2026-12-28T05:19:20.878859"
+      "updatedAt": "2026-12-28T12:38:48.940471"
     },
     "8462.TW": {
       "symbol": "8462.TW",
@@ -790,7 +790,7 @@
       "monthChange": 2.0,
       "week52High": 159.0,
       "week52Low": 142.5,
-      "volume": 62061,
+      "volume": 104159,
       "history": [
         {
           "date": "2026-11-09",
@@ -933,21 +933,21 @@
           "close": 153.0
         }
       ],
-      "updatedAt": "2026-12-28T05:19:21.009987"
+      "updatedAt": "2026-12-28T12:38:49.148704"
     },
     "00885.TW": {
       "symbol": "00885.TW",
       "name": "00885.TW",
       "currency": "TWD",
-      "price": 16.43,
-      "change": -0.01,
-      "changePct": -0.06,
+      "price": 16.45,
+      "change": 0.01,
+      "changePct": 0.06,
       "prevClose": 16.44,
-      "weekChange": -2.95,
-      "monthChange": -8.77,
+      "weekChange": -2.84,
+      "monthChange": -8.66,
       "week52High": 18.35,
       "week52Low": 16.3,
-      "volume": 1043521,
+      "volume": 1090379,
       "history": [
         {
           "date": "2026-11-09",
@@ -1083,24 +1083,24 @@
         },
         {
           "date": "2026-12-28",
-          "close": 16.43
+          "close": 16.45
         }
       ],
-      "updatedAt": "2026-12-28T05:19:21.129837"
+      "updatedAt": "2026-12-28T12:38:49.291891"
     },
     "009816.TW": {
       "symbol": "009816.TW",
       "name": "009816.TW",
       "currency": "TWD",
-      "price": 13.02,
-      "change": -0.03,
-      "changePct": -0.23,
+      "price": 12.96,
+      "change": -0.09,
+      "changePct": -0.69,
       "prevClose": 13.05,
-      "weekChange": -1.51,
-      "monthChange": -10.45,
+      "weekChange": -1.97,
+      "monthChange": -10.87,
       "week52High": 15.56,
       "week52Low": 12.08,
-      "volume": 61038764,
+      "volume": 71583961,
       "history": [
         {
           "date": "2026-11-09",
@@ -1236,10 +1236,10 @@
         },
         {
           "date": "2026-12-28",
-          "close": 13.02
+          "close": 12.96
         }
       ],
-      "updatedAt": "2026-12-28T05:19:21.249419"
+      "updatedAt": "2026-12-28T12:38:49.486108"
     },
     "AAPL": {
       "symbol": "AAPL",
@@ -1396,7 +1396,7 @@
           "close": 345.67
         }
       ],
-      "updatedAt": "2026-12-28T05:19:21.418354"
+      "updatedAt": "2026-12-28T12:38:49.702109"
     },
     "NVDA": {
       "symbol": "NVDA",
@@ -1553,7 +1553,7 @@
           "close": 141.83
         }
       ],
-      "updatedAt": "2026-12-28T05:19:21.555539"
+      "updatedAt": "2026-12-28T12:38:49.840616"
     },
     "TSLA": {
       "symbol": "TSLA",
@@ -1710,7 +1710,7 @@
           "close": 393.52
         }
       ],
-      "updatedAt": "2026-12-28T05:19:21.673620"
+      "updatedAt": "2026-12-28T12:38:49.952549"
     },
     "TSM": {
       "symbol": "TSM",
@@ -1867,7 +1867,7 @@
           "close": 348.11
         }
       ],
-      "updatedAt": "2026-12-28T05:19:21.825568"
+      "updatedAt": "2026-12-28T12:38:50.106112"
     },
     "LABU": {
       "symbol": "LABU",
@@ -2024,7 +2024,7 @@
           "close": 233.76
         }
       ],
-      "updatedAt": "2026-12-28T05:19:21.953109"
+      "updatedAt": "2026-12-28T12:38:50.229771"
     },
     "VTI": {
       "symbol": "VTI",
@@ -2181,7 +2181,7 @@
           "close": 364.72
         }
       ],
-      "updatedAt": "2026-12-28T05:19:22.151289"
+      "updatedAt": "2026-12-28T12:38:50.390591"
     },
     "VXUS": {
       "symbol": "VXUS",
@@ -2338,7 +2338,7 @@
           "close": 78.5
         }
       ],
-      "updatedAt": "2026-12-28T05:19:22.284541"
+      "updatedAt": "2026-12-28T12:38:50.535945"
     },
     "COHR": {
       "symbol": "COHR",
@@ -2495,7 +2495,7 @@
           "close": 257.4
         }
       ],
-      "updatedAt": "2026-12-28T05:19:22.395560"
+      "updatedAt": "2026-12-28T12:38:50.667216"
     }
   }
 }
